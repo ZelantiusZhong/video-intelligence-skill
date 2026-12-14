@@ -1,0 +1,19 @@
+{
+  "output": "~/Videos/VIS",
+  "model": "~/.local/share/video-intelligence-skill/models/ggml-base.bin",
+  "mode": "quick",
+  "language": "auto",
+  "speech": "auto",
+  "chunk": 180,
+  "threads": 3,
+  "confidence": 0.70,
+  "interval": 30,
+  "scene": 0.32,
+  "width": 1280,
+  "max_mb": 4096,
+  "frames": true,
+  "ocr": true,
+  "ffmpeg": "ffmpeg",
+  "ffprobe": "ffprobe",
+  "downloader": "yt-dlp"
+}

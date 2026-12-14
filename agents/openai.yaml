@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Intelligence Skill (VIS)"
+  short_description: "Transcribe and analyze videos with timestamped evidence"
+  default_prompt: "Use $video-intelligence-skill to analyze this video in Chinese with timestamped evidence."
